@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox spacing="10" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="app.controller.InscripcionController">
+      <HBox>
+      		<TextField fx:id="txtAlumno" promptText="Alumno"/>
+     		 <TextField fx:id="txtCurso" promptText="Curso"/>
+      		<TextField fx:id="txtHoras" promptText="Horas"/>
+      </HBox>
+       <HBox>
+       		<Button text="Agregar" fx:id="btnAgregar" onAction="#agregar"/>
+       		<Button text="Eliminar" fx:id="btnEliminar" onAction="#eliminar"/>
+       </HBox>
+       <TableView fx:id="tabla"/>
+       <Label fx:id="lblhoras"/>
+       <Label fx:id="lblerror"/>
+
+</VBox>
